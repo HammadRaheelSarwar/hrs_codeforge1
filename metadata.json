@@ -1,0 +1,7 @@
+{
+  "name": "HRS CodeForge",
+  "description": "An autonomous multi-agent AI engineering team powered by Gemini 3 Pro. Architects, develops, debugs, and tests software from a single prompt.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
